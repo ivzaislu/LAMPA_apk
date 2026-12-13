@@ -27,7 +27,7 @@ import java.util.Locale
  */
 object JustPlusPlayer {
     // Players on the Just+ nested playlist contract; beta builds add a suffix to the package
-    private val PLAYER_PREFIXES = listOf("com.justplus.player", "com.lampaua.player", "com.syntex.player")
+    private val PLAYER_PREFIXES = listOf("com.justplus.player", "com.lampaua.player", "com.syntex.player", "com.luna.player")
 
     fun matches(name: String) = PLAYER_PREFIXES.any { name.startsWith(it) }
 
